@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anatoly and Margarita//Wedding 2027//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-20270710@sheldonlan.github.io
+DTSTAMP:20261228T000000Z
+DTSTART:20270710T083000Z
+DTEND:20270710T150000Z
+SUMMARY:Свадьба Анатолия и Маргариты
+LOCATION:Отель Slumo\, ул. Новая Заря\, 53А\, Новоси
+ бирск
+DESCRIPTION:Сбор гостей в 15:30. В 16:30 — выездная 
+ регистрация. С 17:00 до 22:00 — банкет. Парков
+ ка у отеля. Подробности: https://sheldonlan.github.io/
+URL:https://sheldonlan.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Свадьба Анатолия и Маргариты
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
